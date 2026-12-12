@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="spyBgGrad" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C28" />
+      <stop offset="100%" stop-color="#090C12" />
+    </linearGradient>
+    <linearGradient id="spyBezelGrad" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="spyRecGrad" x1="88" y1="88" x2="168" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="55%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#spyBgGrad)" />
+  <rect x="12" y="12" width="232" height="232" rx="54" stroke="url(#spyBezelGrad)" stroke-width="6" />
+  <rect x="42" y="54" width="172" height="148" rx="24" fill="#0D1119" stroke="#2D3748" stroke-width="5" />
+  <path d="M58 84V70C58 67.7909 59.7909 66 62 66H76" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" />
+  <path d="M198 84V70C198 67.7909 196.209 66 194 66H180" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" />
+  <path d="M58 172V186C58 188.209 59.7909 190 62 190H76" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" />
+  <path d="M198 172V186C198 188.209 196.209 190 194 190H180" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" />
+  <circle cx="128" cy="128" r="46" stroke="#EF4444" stroke-opacity="0.35" stroke-width="5" />
+  <circle cx="128" cy="128" r="32" fill="url(#spyRecGrad)" />
+  <circle cx="117" cy="117" r="9" fill="#FFFFFF" fill-opacity="0.24" />
+</svg>
